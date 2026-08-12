@@ -1,0 +1,3 @@
+# Pitch entretien — Ligne Automatisée & Supervision SCADA
+
+Ce projet marque le passage de la consommation de données industrielles à la programmation effective d'un automate. J'ai conçu une machine d'états IEC 61131-3 sous OpenPLC, avec temporisations, permissifs, défauts mémorisés et compteurs de production. Les données sont exposées directement en Modbus TCP puis supervisées dans Ignition, une plateforme SCADA utilisée en environnement industriel. L'IHM Perspective intègre conduite de ligne, alarmes natives, historique de tags et gestion de droits opérateur/superviseur. Le projet complète ainsi mes réalisations MQTT et OPC-UA en démontrant une chaîne IT/OT complète, de la logique PLC jusqu'à la supervision métier.

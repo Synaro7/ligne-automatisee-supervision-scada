@@ -1,0 +1,30 @@
+# Environnements locaux et secrets
+.env
+.env.*
+*.secret
+*.key
+*.pem
+
+# OpenPLC : artefacts et sauvegardes locaux
+plc/exports/*.st
+plc/exports/*.xml
+plc/exports/*.zip
+plc/openplc-project/build/
+!plc/exports/.gitkeep
+
+# Ignition : exports et données locales volumineuses
+ignition/exports/*.gwbk
+ignition/exports/*.zip
+ignition/exports/*.sqlite
+!ignition/exports/.gitkeep
+!ignition/screenshots/.gitkeep
+
+# Outils et systèmes
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+node_modules/
+*.log
+Thumbs.db
+.DS_Store
