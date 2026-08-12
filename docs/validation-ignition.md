@@ -17,6 +17,7 @@
 | IGN-04 | Historisation | Les cinq tags métier sont historisés dans `Historien_Ligne` et visibles dans Power Chart | Validé |
 | IGN-05 | Rôle opérateur | Démarrage autorisé ; simulation et acquittement refusés | Validé |
 | IGN-06 | Rôle superviseur | Simulation, acquittement du défaut et cycle complet autorisés | Validé |
+| IGN-07 | Navigation Perspective | Accès à `/tendances` depuis la conduite et retour vers `/` | Validé |
 
 ## Tags historisés
 
