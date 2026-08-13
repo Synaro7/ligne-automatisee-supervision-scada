@@ -39,3 +39,5 @@ Historien utilisé : `Historien_Ligne`, de type Core Historian, avec échantillo
 ## Sauvegarde de configuration
 
 Une sauvegarde complète du Gateway Ignition a été générée localement après validation. Le fichier `.gwbk` est conservé dans `ignition/exports/` et est ignoré par Git, car il peut contenir des paramètres sensibles.
+
+Sauvegarde de clôture créée le 13 août 2026 : `ignition/exports/LigneAutomatiseeSCADA_final_2026-08-13.gwbk`.
