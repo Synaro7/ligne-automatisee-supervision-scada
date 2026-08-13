@@ -18,6 +18,7 @@
 | IGN-05 | Rôle opérateur | Démarrage autorisé ; simulation et acquittement refusés | Validé |
 | IGN-06 | Rôle superviseur | Simulation, acquittement du défaut et cycle complet autorisés | Validé |
 | IGN-07 | Navigation Perspective | Accès à `/tendances` depuis la conduite et retour vers `/` | Validé |
+| IGN-08 | Session utilisateur | Utilisateur connecté affiché et déconnexion Perspective opérationnelle | Validé |
 
 ## Tags historisés
 
