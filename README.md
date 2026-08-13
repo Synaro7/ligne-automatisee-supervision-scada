@@ -15,7 +15,7 @@ Les scripts Python présents dans le dépôt sont uniquement des bancs de valida
 - [x] Socle du dépôt et cahier des charges
 - [x] Automate OpenPLC : machine d'états, permissifs, temporisations, défauts et compteurs
 - [x] Validation locale et mapping Modbus TCP
-- [x] Supervision Ignition : tags, synoptique Perspective et commandes
+- [x] Supervision Ignition : tags, vue de conduite Perspective et commandes
 - [x] Alarmes natives, Core Historian et droits utilisateurs
 - [x] Validation finale et documentation de démonstration
 

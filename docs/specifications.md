@@ -34,7 +34,7 @@ Les capteurs et actionneurs sont simulés par des entrées/sorties logicielles c
 | EF-06 | Le PLC détecte au minimum : arrêt d'urgence, perte de sécurité, timeout d'alimentation, timeout de traitement et timeout d'évacuation. | Obligatoire |
 | EF-07 | Un défaut arrête les sorties de mouvement, mémorise sa cause et requiert un acquittement après retour à une situation saine. | Obligatoire |
 | EF-08 | Les commandes, états, compteurs et codes défaut sont disponibles à Ignition par Modbus TCP, sans passerelle applicative entre les deux. | Obligatoire |
-| EF-09 | Ignition fournit un synoptique de la ligne, des commandes opérateur et les états principaux. | Obligatoire |
+| EF-09 | Ignition fournit une vue de conduite de la ligne, des commandes opérateur et les états principaux. | Obligatoire |
 | EF-10 | Ignition configure des alarmes basées sur les tags PLC et conserve un historique de tags significatifs. | Obligatoire |
 | EF-11 | Ignition distingue au minimum les rôles opérateur et superviseur pour les actions sensibles ; l'accès administrateur technique est conservé. | Obligatoire |
 | EF-12 | La documentation inclut le mapping Modbus, la séquence automate, les étapes d'installation et les preuves de test. | Obligatoire |
@@ -59,7 +59,7 @@ Le projet est accepté lorsque les conditions suivantes sont démontrées :
 - un scénario nominal produit au moins une pièce et incrémente les compteurs dans le PLC ;
 - chaque défaut prévu force un arrêt maîtrisé, est visible par Modbus et peut être acquitté selon les règles définies ;
 - Ignition lit les tags PLC et écrit les commandes autorisées via Modbus TCP ;
-- le synoptique reflète le cycle en direct, les alarmes sont configurées et les tags sélectionnés sont historisés ;
+- la vue de conduite reflète le cycle en direct, les alarmes sont configurées et les tags sélectionnés sont historisés ;
 - les rôles opérateur et superviseur ont des autorisations distinctes vérifiées ;
 - les documents permettent à un tiers de reproduire la démonstration localement.
 
@@ -77,6 +77,6 @@ Le projet est accepté lorsque les conditions suivantes sont démontrées :
 | J1 | Arborescence et présent cahier des charges | périmètre et critères approuvés |
 | J2 | Sources OpenPLC et documentation de séquence | cycle nominal et défauts relus |
 | J3 | Mapping et tests Modbus TCP | lecture/écriture locale vérifiée |
-| J4 | Projet Ignition : tags et synoptique | supervision directe opérationnelle |
+| J4 | Projet Ignition : tags et vue de conduite | supervision directe opérationnelle |
 | J5 | Alarmes, historien et rôles | cas d'usage opérateur/admin vérifiés |
 | J6 | Documentation finale portfolio | démonstration reproductible |
