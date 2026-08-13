@@ -20,6 +20,8 @@
 | IGN-07 | Navigation Perspective | Accès à `/tendances` depuis la conduite et retour vers `/` | Validé |
 | IGN-08 | Session utilisateur | Utilisateur connecté affiché et déconnexion Perspective opérationnelle | Validé |
 
+| IGN-09 | Démonstration finale superviseur | Cycle terminé, 4 pièces et 4 cycles affichés, sans alarme active | Validé |
+
 ## Tags historisés
 
 - `Etat_Ligne`
