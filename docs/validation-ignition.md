@@ -35,3 +35,7 @@ Historien utilisé : `Historien_Ligne`, de type Core Historian, avec échantillo
 - `Operateur` : armer, démarrer le cycle et arrêt normal.
 - `Superviseur` : droits opérateur, simulation du procédé et acquittement des défauts.
 - `Administrator` : accès technique conservé pour l'administration et les essais.
+
+## Sauvegarde de configuration
+
+Une sauvegarde complète du Gateway Ignition a été générée localement après validation. Le fichier `.gwbk` est conservé dans `ignition/exports/` et est ignoré par Git, car il peut contenir des paramètres sensibles.
