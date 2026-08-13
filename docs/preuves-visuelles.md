@@ -10,4 +10,7 @@ Les captures ci-dessous documentent les jalons observables du projet. Elles sont
 | [04-historian-power-chart.png](../ignition/screenshots/04-historian-power-chart.png) | Power Chart alimenté par le Core Historian `Historien_Ligne`. |
 | [05-users-roles.png](../ignition/screenshots/05-users-roles.png) | Utilisateurs locaux et séparation des rôles opérateur/superviseur. |
 
+| [06-cycle-final-superviseur.png](../ignition/screenshots/06-cycle-final-superviseur.png) | Cycle final validé par `superviseur_ligne` : 4 pièces, 4 cycles et aucune alarme active. |
+| [07-tendances-cycle-final.png](../ignition/screenshots/07-tendances-cycle-final.png) | Historique des états, défauts et compteurs obtenu après la démonstration finale. |
+
 Les scénarios fonctionnels correspondants sont consignés dans [validation-ignition.md](validation-ignition.md) et [../tests/validation-plc.md](../tests/validation-plc.md).
